@@ -1,1 +1,1 @@
-**Releases Only**
+- [**Releases Only**](https://github.com/dev-370ole/My-Mods/releases)
