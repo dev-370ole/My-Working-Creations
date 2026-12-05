@@ -1,4 +1,4 @@
-# ⚡ My Mods
+# ⚡ My Minecraft Mods
 
 <h3 align="center">Welcome to My Mods!</h3>
 
@@ -19,9 +19,6 @@
 ## 🛠️ Technologies
 
 - Java
-- Lua / Luau
-- Python
-- C#
 
 ## 🚀 About
 
